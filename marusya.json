@@ -3,7 +3,7 @@
   "wake_word": "Маруся",
   "author": "Custom",
   "website": "",
-  "model": "https://raw.githubusercontent.com/Pioneerrd/wake-words/main/marusya.tflite"
+  "model": "https://raw.githubusercontent.com/Pioneerrd/wake-words/main/marusya.tflite",
   "trained_languages": ["ru"],
   "version": 2,
   "micro": {
