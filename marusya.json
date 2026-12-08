@@ -2,7 +2,6 @@
   "type": "micro",
   "wake_word": "Маруся",
   "author": "Custom",
-  "website": "",
   "model": "marusya.tflite",
   "trained_languages": ["ru"],
   "version": 2,
